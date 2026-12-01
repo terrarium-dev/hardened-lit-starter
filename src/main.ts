@@ -1,4 +1,7 @@
 import { LitElement, html } from 'lit';
+import { setLang } from './shared/i18n/i18n.ts';
+
+setLang(__APP_LANG__);
 
 class AppRoot extends LitElement {
   static override properties = { name: { type: String } };
