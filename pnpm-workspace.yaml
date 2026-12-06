@@ -16,3 +16,9 @@ trustPolicy: no-downgrade
 
 # Pin exact package versions without ^ or ~ prefixes
 savePrefix: ''
+
+# Security override for cross-spawn:
+# ESLint's dependency tree currently resolves to a vulnerable version.
+# Keep this override until upstream dependencies include the patched version.
+overrides:
+  cross-spawn: 7.1.2
