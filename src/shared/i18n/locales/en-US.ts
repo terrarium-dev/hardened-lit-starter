@@ -7,8 +7,6 @@ import type { MessageKey } from '../i18n-keys.ts';
 export const enUS: Record<MessageKey, string> = {
   'ui.loading':              'Loading...',
   'ui.welcome':              'Hello, {displayName}',
-  'errors.init_failed':      'LIFF initialization failed.',
-  'errors.invalid_config':   'Invalid LIFF configuration.',
   'errors.invalid_argument': 'An invalid argument was provided.',
   'errors.unauthorized':     'Authorization is required to perform this action.',
   'errors.forbidden':        'You do not have the required permission, or this feature is not supported in the current environment.',

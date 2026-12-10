@@ -8,10 +8,7 @@ export const I18N_KEYS = {
     WELCOME: 'ui.welcome'
   },
   ERRORS: {
-    // LIFF error codes: one key per supported LiffError.code
-    // (lowercase, numeric codes as http_<code>). Other codes share UNKNOWN.
-    INIT_FAILED:      'errors.init_failed',
-    INVALID_CONFIG:   'errors.invalid_config',
+    // Common errors (numeric codes as http_<code>). Unmapped errors share UNKNOWN.
     INVALID_ARGUMENT: 'errors.invalid_argument',
     UNAUTHORIZED:     'errors.unauthorized',
     FORBIDDEN:        'errors.forbidden',

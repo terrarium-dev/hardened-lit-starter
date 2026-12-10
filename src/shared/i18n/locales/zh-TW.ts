@@ -7,8 +7,6 @@ import type { MessageKey } from '../i18n-keys.ts';
 export const zhTW: Record<MessageKey, string> = {
   'ui.loading':              '載入中…',
   'ui.welcome':              '哈囉，{displayName}',
-  'errors.init_failed':      'LIFF 初始化失敗',
-  'errors.invalid_config':   'LIFF 設定無效',
   'errors.invalid_argument': '提供的參數無效',
   'errors.unauthorized':     '執行此操作須取得授權',
   'errors.forbidden':        '您沒有所須的權限，或目前的環境不支援此功能',
