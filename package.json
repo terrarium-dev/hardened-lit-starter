@@ -15,7 +15,6 @@
   },
   "packageManager": "pnpm@11.28.11",
   "dependencies": {
-    "@line/liff": "2.32.0",
     "lit": "3.3.3"
   },
   "devDependencies": {
