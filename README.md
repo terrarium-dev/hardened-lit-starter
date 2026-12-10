@@ -20,7 +20,7 @@ A minimal, security-first starter built with [Lit](https://lit.dev/) and TypeScr
     - Strict Content Security Policy (CSP) to block unauthorized inline scripts
     - Trusted Types enforced to block XSS from raw HTML string injection
 - **Code quality**: ESLint with type-aware, `security`, and `lit` rules
-- **Dev environment**: Runs as non-root; processes cannot gain higher privileges at runtime
+- **Dev environment**: Runs as non-root with all Linux capabilities dropped; processes cannot gain higher privileges at runtime
 
 
 ## Getting Started

@@ -4,7 +4,7 @@
     "dockerfile": "Dockerfile"
   },
   "remoteUser": "node",
-  "runArgs": ["--security-opt=no-new-privileges"],
+  "runArgs": ["--security-opt=no-new-privileges", "--cap-drop=ALL"],
   "forwardPorts": [8000],
   "postCreateCommand": "pnpm install --frozen-lockfile",
   "customizations": {
