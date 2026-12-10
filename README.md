@@ -16,7 +16,9 @@ A minimal, security-first starter built with [Lit](https://lit.dev/) and TypeScr
 - **Package security**:
     - Dependencies pinned to exact versions; packages must be at least 7 days old to install
     - Install scripts disabled, except for esbuild
-- **Content security**: Strict Content Security Policy (CSP) to block unauthorized inline scripts
+- **Content security**:
+    - Strict Content Security Policy (CSP) to block unauthorized inline scripts
+    - Trusted Types enforced to block XSS from raw HTML string injection
 - **Code quality**: ESLint with type-aware, `security`, and `lit` rules
 - **Dev environment**: Runs as non-root; processes cannot gain higher privileges at runtime
 
