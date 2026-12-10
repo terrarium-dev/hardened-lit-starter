@@ -16,7 +16,9 @@
 - **套件安全**：
     - 相依性套件鎖定精確版本號，至少發佈 7 天後才可安裝
     - 停用套件安裝時自動執行的腳本 (Install Scripts)，僅允許 esbuild 執行
-- **內容安全**：嚴格的內容安全政策 (CSP)，阻擋未授權的 inline script
+- **內容安全**：
+    - 嚴格的內容安全政策 (CSP)，阻擋未授權的 inline script
+    - 啟用 Trusted Types，阻擋以字串直接寫入 HTML 造成的 XSS
 - **程式碼品質**：ESLint 啟用型別資訊, `security` 與 `lit` 規則
 - **開發環境**：以非 root 執行，限制 Process 在執行期間取得比目前更高的權限
 
