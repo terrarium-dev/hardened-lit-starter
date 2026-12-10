@@ -27,8 +27,9 @@ A minimal, security-first starter built with [Lit](https://lit.dev/) and TypeScr
 
 **Requirements:**
 
-- Docker
-- Visual Studio Code
+- Docker or Podman
+  - Set `"dev.containers.dockerPath": "podman"` | `"docker"` in VS Code
+- Visual Studio Code 
 - Dev Containers extension
 
 **Steps:**
