@@ -27,7 +27,8 @@
 
 **環境需求：**
 
-- Docker
+- Docker or Podman
+  - 在 VS Code 中設定 `"dev.containers.dockerPath": "podman"` | `"docker"`
 - Visual Studio Code
 - Dev Containers 擴充套件
 
