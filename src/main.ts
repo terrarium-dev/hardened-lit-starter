@@ -9,7 +9,7 @@ class AppRoot extends LitElement {
 
   constructor() {
     super();
-    this.name = 'LIFF + Lit';
+    this.name = 'Lit';
   }
 
   override render() {
