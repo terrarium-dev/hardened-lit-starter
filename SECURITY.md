@@ -23,4 +23,4 @@ Reports will be reviewed, and confirmed vulnerabilities will be addressed prompt
 ## Scope
 
 - In scope: code and configuration maintained in this repository.
-- Out of scope: vulnerabilities in upstream dependencies (e.g., `@line/liff` and `lit`). Please report these directly to the respective upstream projects.
+- Out of scope: vulnerabilities in upstream dependencies (e.g., `lit`). Please report these directly to the respective upstream projects.
