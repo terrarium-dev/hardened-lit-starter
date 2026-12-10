@@ -1,5 +1,5 @@
 {
-  "name": "liff-lit-starter",
+  "name": "hardened-lit-starter",
   "build": {
     "dockerfile": "Dockerfile"
   },
