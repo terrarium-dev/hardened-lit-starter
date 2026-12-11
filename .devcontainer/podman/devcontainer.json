@@ -1,7 +1,7 @@
 {
   "name": "hardened-lit-starter",
   "build": {
-    "dockerfile": "../Dockerfile"
+    "dockerfile": "../Dockerfile", "context": ".."
   },
   "remoteUser": "node",
   "runArgs": ["--security-opt=no-new-privileges", "--cap-drop=ALL", "--userns=keep-id"],
