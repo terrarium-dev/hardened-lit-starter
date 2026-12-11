@@ -10,7 +10,7 @@
 
 請勿透過公開 Issue 揭露漏洞細節，以免在修補完成前遭到利用。
 
-請透過 GitHub 的私人漏洞回報功能：[回報漏洞](../../../security/advisories/new)
+請透過 GitHub 的私人漏洞回報功能：[回報漏洞](../../../security/advisories/new)，操作說明請參閱 [GitHub 官方文件](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability)
 
 回報時請盡可能提供以下資訊：
 
