@@ -3,5 +3,7 @@ ENV LANG=C.UTF-8
 RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates git less \
  && rm -rf /var/lib/apt/lists/*
-RUN npm install -g --ignore-scripts pnpm@11.28.11
+COPY pnpm/package.json pnpm/package-lock.json /opt/pnpm/
+RUN npm ci --prefix /opt/pnpm --ignore-scripts --omit=dev
+ENV PATH="/opt/pnpm/node_modules/.bin:${PATH}"
 USER node

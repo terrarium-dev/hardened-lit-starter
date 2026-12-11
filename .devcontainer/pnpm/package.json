@@ -1,0 +1,8 @@
+{
+  "name": "devcontainer-pnpm",
+  "private": true,
+  "description": "Pins pnpm for the dev container with lockfile integrity hashes.",
+  "dependencies": {
+    "pnpm": "11.28.11"
+  }
+}
