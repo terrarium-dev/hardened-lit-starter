@@ -4,6 +4,7 @@ RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates git less \
  && rm -rf /var/lib/apt/lists/*
 COPY pnpm/package.json pnpm/package-lock.json /opt/pnpm/
-RUN npm ci --prefix /opt/pnpm --ignore-scripts --omit=dev
+RUN npm ci --prefix /opt/pnpm --ignore-scripts --omit=dev \
+ && npm rebuild --prefix /opt/pnpm pnpm
 ENV PATH="/opt/pnpm/node_modules/.bin:${PATH}"
 USER node
