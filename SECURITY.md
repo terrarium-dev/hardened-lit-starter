@@ -10,7 +10,7 @@ This is a template repository. Only the latest state of the `main` branch is sup
 
 Do not disclose vulnerability details in public GitHub issues to prevent exploitation before a fix is available.
 
-Use GitHub's private vulnerability reporting feature: [Report a vulnerability](../../security/advisories/new).
+Use GitHub's private vulnerability reporting feature: [Report a vulnerability](../../security/advisories/new). For instructions, see [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability).
 
 Please include the following information where possible:
 
