@@ -50,6 +50,8 @@ A minimal, security-first starter built with [Lit](https://lit.dev/) and TypeScr
 | `pnpm typecheck` | Run the TypeScript type check                      |
 | `pnpm lint`      | Run ESLint                                         |
 | `pnpm check`     | Run the type check and ESLint                      |
+| `pnpm test`      | Run the unit tests                                 |
+| `pnpm test:report` | Run the unit tests and write a JUnit report to `docs/test-reports/` |
 
 
 ## License

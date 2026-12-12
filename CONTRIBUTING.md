@@ -13,13 +13,18 @@ Read the [README](README.md) for development environment setup and license infor
 
 ## 3. Before You Commit
 
-Run the following command locally before committing:
+Run the following commands locally before committing:
 
-`pnpm check`
+`pnpm check`  
+`pnpm test`
 
 Do not bypass checks (e.g., using `--no-verify`).
 
-## 4. Git Workflow
+## 4. Testing
+
+When you add major new functionality, add automated tests for it. Tests live in `tests/`, mirroring `src/`. Use `node:test` and Given / When / Then test names.
+
+## 5. Git Workflow
 
 - Commit messages: follow [Conventional Commits](https://www.conventionalcommits.org/), using the format `type(scope): subject`.
 - PR title: follow the commit message format.

@@ -15,7 +15,7 @@ AI 助理在本專案中必須遵守的規則。
 可直接執行（無須同意）：
 
 - `pnpm install --frozen-lockfile`
-- `pnpm check`、`pnpm typecheck`、`pnpm lint`、`pnpm build`、`pnpm audit`
+- `pnpm check`、`pnpm typecheck`、`pnpm lint`、`pnpm test`、`pnpm build`、`pnpm audit`
 
 須先取得 repo 維護者同意：
 
@@ -37,7 +37,7 @@ AI 助理在本專案中必須遵守的規則。
   - 檢查 GitHub Advisory Database
   - 在 PR 說明檢查結果
 - 3.6 `eslint.config.js` 維持 `.js`（避免引入 `jiti`）
-- 3.7 `tsconfig.json` 維持 `"types": []`（限制自動載入的全域型別）
+- 3.7 `tsconfig.json` 維持 `"types": []`（限制自動載入的全域型別）；`tests/` 與 `scripts/` 有各自的 `tsconfig.json`，並啟用 Node 型別
 
 ## 4. 資安
 

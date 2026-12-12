@@ -20,7 +20,7 @@ uncomment the following line:
 The following actions may be performed without approval:
 
 - `pnpm install --frozen-lockfile`
-- `pnpm check`, `pnpm typecheck`, `pnpm lint`, `pnpm build`, `pnpm audit`
+- `pnpm check`, `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm build`, `pnpm audit`
 
 The following actions require approval from the repository maintainer:
 
@@ -42,7 +42,7 @@ The following actions require approval from the repository maintainer:
   - Check the GitHub Advisory Database.
   - Document the results in the PR.
 - 3.6 Keep `eslint.config.js` as `.js` to avoid introducing `jiti`.
-- 3.7 Keep `"types": []` in `tsconfig.json` to restrict automatically included global types.
+- 3.7 Keep `"types": []` in `tsconfig.json` to restrict automatically included global types. `tests/` and `scripts/` have their own `tsconfig.json` with Node types.
 
 ## 4. Security
 
