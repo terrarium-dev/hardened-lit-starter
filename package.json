@@ -9,9 +9,11 @@
   "scripts": {
     "dev": "node --env-file-if-exists=.env.development scripts/esbuild.config.ts --dev",
     "build": "node --env-file-if-exists=.env.development scripts/esbuild.config.ts",
-    "typecheck": "tsc --noEmit && tsc -p scripts/tsconfig.json --noEmit",
-    "lint": "eslint src scripts",
-    "check": "pnpm typecheck && pnpm lint"
+    "typecheck": "tsc --noEmit && tsc -p tests/tsconfig.json --noEmit && tsc -p scripts/tsconfig.json --noEmit",
+    "lint": "eslint src scripts tests",
+    "check": "pnpm typecheck && pnpm lint",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "test:report": "mkdir -p docs/test-reports && node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=docs/test-reports/junit.xml \"tests/**/*.test.ts\""
   },
   "packageManager": "pnpm@12.27.0",
   "dependencies": {
