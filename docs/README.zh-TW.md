@@ -50,6 +50,8 @@
 | `pnpm typecheck` | 執行 TypeScript 型別檢查             |
 | `pnpm lint`      | 執行 ESLint                         |
 | `pnpm check`     | 執行型別檢查與 ESLint                |
+| `pnpm test`      | 執行單元測試                         |
+| `pnpm test:report` | 執行單元測試，並輸出 JUnit 報告至 `docs/test-reports/` |
 
 
 ## 參與貢獻

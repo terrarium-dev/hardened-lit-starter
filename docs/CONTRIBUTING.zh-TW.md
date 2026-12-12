@@ -15,11 +15,16 @@
 
 提交前，請先在本機執行：
 
-`pnpm check`
+`pnpm check`  
+`pnpm test`
 
 請勿跳過檢查（例如使用 `--no-verify`）
 
-## 4. Git 工作流程
+## 4. 測試
+
+新增主要功能時，請同時為該功能新增自動化測試。放置在專案根目錄的 `tests/`，其目錄結構對應於 `src/`，以 `node:test` 執行。測試名稱採 Given / When / Then 寫法
+
+## 5. Git 工作流程
 
 - Commit 訊息：遵循 [Conventional Commits](https://www.conventionalcommits.org/)，格式為 `type(scope): subject`
 - PR 標題：沿用 Commit 訊息格式
